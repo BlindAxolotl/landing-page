@@ -45,19 +45,27 @@ button {
     flex: 1;
 }
 
-.header, .hero-section, .footer {
+.header, .hero-bg, .footer {
     background-color: #1F2937;
+}
+
+.hero-bg {
     display: flex;
+    justify-content: center;
 }
 
 .header {
+    display: flex;
     justify-content: space-around;
     align-items: center;
 }
 
 .hero-section {
-    justify-content: center;
+    display: flex;
+    justify-content: space-between;
+    width: 55%;
     gap: 50px;
+    padding: 100px;
 }
 
 .hero-content {
@@ -104,4 +112,38 @@ button, .cta {
     border-radius: 8px;
     width: 150px;
     height: 150px;
+}
+
+.quote-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #E5E7EB;
+    padding: 100px;
+}
+
+.quote-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    align-self: flex-start;
+}
+
+.author {
+    font-weight: bold;
+    align-self: flex-end;
+}
+
+.footer {
+    display: flex;
 }
