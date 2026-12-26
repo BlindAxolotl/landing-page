@@ -1,5 +1,5 @@
 # landing-page
 
-## The Odin Project - Landin Page Project
+## The Odin Project - Landing Page Project
 
 - Fake landing page for practicing HTML & CSS fundamentals.
