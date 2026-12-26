@@ -34,6 +34,11 @@ h2 {
     font-weight: 900;
 }
 
+h3 {
+    margin: 0;
+    padding: 0;
+}
+
 button {
     border: none;
     border-radius: 6px;
@@ -94,7 +99,7 @@ button, .cta {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 25px;
+    padding: 25px 25px 100px 25px;
 }
 
 .card-div {
@@ -146,4 +151,26 @@ button, .cta {
 
 .footer {
     display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f9faf8;
+}
+
+.cta-div {
+    padding: 100px 500px;
+}
+
+.cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #f9faf8;
+    gap: 100px;
+    padding: 25px 100px;
+    border-radius: 6px;
+}
+
+.cta button {
+
+    border: 2px solid #f9faf8;
 }
